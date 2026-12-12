@@ -1,0 +1,224 @@
+{
+    "dataset": {
+        "file": "data/loan_approval_dataset.csv",
+        "records": 4269,
+        "features": [
+            "no_of_dependents",
+            "income_annum",
+            "loan_amount",
+            "loan_term",
+            "cibil_score",
+            "residential_assets_value",
+            "commercial_assets_value",
+            "luxury_assets_value",
+            "bank_asset_value",
+            "education",
+            "self_employed"
+        ],
+        "target": "loan_status",
+        "training_records": 3415,
+        "test_records": 854,
+        "class_distribution": {
+            "Approved": 2656,
+            "Rejected": 1613
+        }
+    },
+    "selected_model": "Gradient Boosting",
+    "selection_metric": "Mean 5-fold cross-validation ROC-AUC on training data",
+    "models": {
+        "Logistic Regression": {
+            "cv_roc_auc_mean": 0.9664,
+            "cv_roc_auc_std": 0.0026,
+            "test_accuracy": 0.9356,
+            "test_precision_approved": 0.9542,
+            "test_recall_approved": 0.9416,
+            "test_f1_approved": 0.9479,
+            "test_balanced_accuracy": 0.9337,
+            "test_roc_auc": 0.9748,
+            "confusion_matrix": [
+                [
+                    299,
+                    24
+                ],
+                [
+                    31,
+                    500
+                ]
+            ],
+            "classification_report": {
+                "Rejected": {
+                    "precision": 0.906060606060606,
+                    "recall": 0.9256965944272446,
+                    "f1-score": 0.9157733537519143,
+                    "support": 323.0
+                },
+                "Approved": {
+                    "precision": 0.9541984732824428,
+                    "recall": 0.9416195856873822,
+                    "f1-score": 0.9478672985781991,
+                    "support": 531.0
+                },
+                "accuracy": 0.9355971896955504,
+                "macro avg": {
+                    "precision": 0.9301295396715243,
+                    "recall": 0.9336580900573135,
+                    "f1-score": 0.9318203261650566,
+                    "support": 854.0
+                },
+                "weighted avg": {
+                    "precision": 0.9359917623776965,
+                    "recall": 0.9355971896955504,
+                    "f1-score": 0.9357287222563139,
+                    "support": 854.0
+                }
+            }
+        },
+        "Decision Tree": {
+            "cv_roc_auc_mean": 0.9911,
+            "cv_roc_auc_std": 0.0014,
+            "test_accuracy": 0.9742,
+            "test_precision_approved": 0.9942,
+            "test_recall_approved": 0.9642,
+            "test_f1_approved": 0.979,
+            "test_balanced_accuracy": 0.9775,
+            "test_roc_auc": 0.9936,
+            "confusion_matrix": [
+                [
+                    320,
+                    3
+                ],
+                [
+                    19,
+                    512
+                ]
+            ],
+            "classification_report": {
+                "Rejected": {
+                    "precision": 0.943952802359882,
+                    "recall": 0.9907120743034056,
+                    "f1-score": 0.9667673716012085,
+                    "support": 323.0
+                },
+                "Approved": {
+                    "precision": 0.9941747572815534,
+                    "recall": 0.9642184557438794,
+                    "f1-score": 0.9789674952198852,
+                    "support": 531.0
+                },
+                "accuracy": 0.9742388758782201,
+                "macro avg": {
+                    "precision": 0.9690637798207177,
+                    "recall": 0.9774652650236425,
+                    "f1-score": 0.9728674334105469,
+                    "support": 854.0
+                },
+                "weighted avg": {
+                    "precision": 0.9751798024341296,
+                    "recall": 0.9742388758782201,
+                    "f1-score": 0.9743531627505262,
+                    "support": 854.0
+                }
+            }
+        },
+        "Random Forest": {
+            "cv_roc_auc_mean": 0.997,
+            "cv_roc_auc_std": 0.0014,
+            "test_accuracy": 0.9778,
+            "test_precision_approved": 0.9812,
+            "test_recall_approved": 0.9831,
+            "test_f1_approved": 0.9821,
+            "test_balanced_accuracy": 0.976,
+            "test_roc_auc": 0.9969,
+            "confusion_matrix": [
+                [
+                    313,
+                    10
+                ],
+                [
+                    9,
+                    522
+                ]
+            ],
+            "classification_report": {
+                "Rejected": {
+                    "precision": 0.9720496894409938,
+                    "recall": 0.9690402476780186,
+                    "f1-score": 0.9705426356589147,
+                    "support": 323.0
+                },
+                "Approved": {
+                    "precision": 0.981203007518797,
+                    "recall": 0.9830508474576272,
+                    "f1-score": 0.9821260583254939,
+                    "support": 531.0
+                },
+                "accuracy": 0.977751756440281,
+                "macro avg": {
+                    "precision": 0.9766263484798954,
+                    "recall": 0.9760455475678229,
+                    "f1-score": 0.9763343469922043,
+                    "support": 854.0
+                },
+                "weighted avg": {
+                    "precision": 0.9777410382692298,
+                    "recall": 0.977751756440281,
+                    "f1-score": 0.977744974576893,
+                    "support": 854.0
+                }
+            }
+        },
+        "Gradient Boosting": {
+            "cv_roc_auc_mean": 0.9979,
+            "cv_roc_auc_std": 0.0005,
+            "test_accuracy": 0.9824,
+            "test_precision_approved": 0.9796,
+            "test_recall_approved": 0.9925,
+            "test_f1_approved": 0.986,
+            "test_balanced_accuracy": 0.9792,
+            "test_roc_auc": 0.9983,
+            "confusion_matrix": [
+                [
+                    312,
+                    11
+                ],
+                [
+                    4,
+                    527
+                ]
+            ],
+            "classification_report": {
+                "Rejected": {
+                    "precision": 0.9873417721518988,
+                    "recall": 0.9659442724458205,
+                    "f1-score": 0.9765258215962441,
+                    "support": 323.0
+                },
+                "Approved": {
+                    "precision": 0.9795539033457249,
+                    "recall": 0.992467043314501,
+                    "f1-score": 0.9859681945743686,
+                    "support": 531.0
+                },
+                "accuracy": 0.9824355971896955,
+                "macro avg": {
+                    "precision": 0.9834478377488118,
+                    "recall": 0.9792056578801607,
+                    "f1-score": 0.9812470080853064,
+                    "support": 854.0
+                },
+                "weighted avg": {
+                    "precision": 0.98249943217991,
+                    "recall": 0.9824355971896955,
+                    "f1-score": 0.9823968989397853,
+                    "support": 854.0
+                }
+            }
+        }
+    },
+    "notes": [
+        "loan_id is excluded because it is an identifier, not an applicant feature.",
+        "cibil_score is used as a numerical feature.",
+        "All preprocessing is fitted inside each training fold through a pipeline.",
+        "This is an educational model and not an actual bank approval decision."
+    ]
+}
